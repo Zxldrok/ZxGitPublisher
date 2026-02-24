@@ -10,7 +10,6 @@ ZxGitPublisher est un petit script Python qui permet de …
 - Commit automatique avec message personnalisé
 - Push vers plusieurs dépôts distants
 - Création de tag et release GitHub
-- (ajoute ici ce que FAIT VRAIMENT ton app.py)
 
 ## Installation
 ```bash
